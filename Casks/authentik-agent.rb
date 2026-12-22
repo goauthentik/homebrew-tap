@@ -1,6 +1,6 @@
 cask "authentik-agent" do
-  version "0.81.0"
-  sha256 "04f40bc4b655c2bb5806d012410bcdc6c7c45149d9e2a8944e514528667975f6"
+  version "0.82.0"
+  sha256 "1861eff914df74b3363723a970a6d1e4902ac7eb269a94e11aea313701238fe6"
 
   url "https://github.com/goauthentik/platform/releases/download/v#{version}/authentik.Agent.Installer.pkg"
   name "authentik Agent"
